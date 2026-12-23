@@ -1,0 +1,14 @@
+# Generated decks and local/private material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+node_modules/
+.tmp/
+scratch/
+private/
+.user_uploaded/
+output/
+dist/
+.DS_Store

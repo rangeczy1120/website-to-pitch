@@ -1,0 +1,23 @@
+{
+  "_note": "示例输入契约，尚未提供读取该配置的 CLI。",
+  "productName": "",
+  "siteUrl": "",
+  "repositoryPath": "",
+  "audience": "",
+  "purpose": "product pitch",
+  "durationMinutes": 5,
+  "targetMode": "choose-with-user",
+  "outputDirectory": "./presentation",
+  "approvedAssetPaths": [],
+  "forbiddenTerms": [],
+  "viewports": [
+    {"width": 1920, "height": 1080},
+    {"width": 1440, "height": 900},
+    {"width": 1280, "height": 720}
+  ],
+  "maxStandaloneMiB": 8,
+  "requireOffline": true,
+  "exportPdf": false,
+  "allowAuthPageCapture": false,
+  "reviewGates": ["brand-and-facts", "storyline", "style-and-stage"]
+}
